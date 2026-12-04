@@ -1,0 +1,1756 @@
+{
+  "get_today": {
+    "generated_at": "2030-04-08T09:00:00Z",
+    "clock": {
+      "verdict": "DEMO",
+      "detail": "Fixed fictional demonstration time; no clock check was performed.",
+      "reliable": false
+    },
+    "mission_interrupt": null,
+    "current_priority": {
+      "domain": "LEGAL",
+      "rank": 120,
+      "label": "Demo: complete supplier onboarding review"
+    },
+    "one_task": {
+      "id": 1001,
+      "title": "Demo: review supplier scope",
+      "domain": "LEGAL",
+      "priority": 120,
+      "status": "NOT_STARTED",
+      "owner": "GARY",
+      "next_action": "Compare the fictional scope with the demo checklist.",
+      "done_when": "Demo scope review is recorded.",
+      "blocked_reason": null,
+      "due_date": null,
+      "due_in": null,
+      "evidence_path": null
+    },
+    "done_when": "Demo scope review is recorded.",
+    "why_this_is_first": "The fictional supplier review unlocks the example project handoff.",
+    "decision_inputs": {
+      "task_id": 1001,
+      "title": "Demo: review supplier scope",
+      "domain": "LEGAL",
+      "domain_priority_rank": 120,
+      "legal_consequence": false,
+      "health_consequence": false,
+      "disability_impact": false,
+      "cash_impact": false,
+      "revenue_impact": false,
+      "relocation_impact": false,
+      "education_impact": false,
+      "due_date": null,
+      "days_remaining": null,
+      "deadline_confidence": "UNKNOWN",
+      "dependency_blocked": false,
+      "blocked_by": [],
+      "gary_required": true,
+      "claude_autonomous": false,
+      "status": "NOT_STARTED",
+      "evidence_defined": true,
+      "evidence_held": false,
+      "information_confidence": "ESTIMATE"
+    },
+    "deadlines": [],
+    "matters": [
+      {
+        "id": 5001,
+        "key": "demo-supplier",
+        "title": "Demo supplier onboarding",
+        "type": "BUSINESS_REVIEW",
+        "domain": "LEGAL",
+        "case_number": "DEMO-REVIEW-001",
+        "case_number_confidence": "ESTIMATE",
+        "jurisdiction": "DEMO_ONLY",
+        "status": "ACTIVE",
+        "never_merge": true
+      },
+      {
+        "id": 5002,
+        "key": "demo-launch",
+        "title": "Demo launch readiness",
+        "type": "BUSINESS_REVIEW",
+        "domain": "LEGAL",
+        "case_number": "DEMO-REVIEW-002",
+        "case_number_confidence": "ESTIMATE",
+        "jurisdiction": "DEMO_ONLY",
+        "status": "ACTIVE",
+        "never_merge": true
+      }
+    ],
+    "claude_can_handle": [
+      {
+        "id": 1002,
+        "title": "Demo: draft supplier checklist",
+        "domain": "LEGAL",
+        "priority": 120,
+        "status": "NOT_STARTED",
+        "owner": "CLAUDE",
+        "next_action": "Prepare an illustrative checklist from synthetic records.",
+        "done_when": "Draft checklist is available in the demo.",
+        "blocked_reason": null,
+        "due_date": null,
+        "due_in": null,
+        "evidence_path": null
+      },
+      {
+        "id": 1004,
+        "title": "Demo: prepare project handoff",
+        "domain": "BUSINESS",
+        "priority": 220,
+        "status": "BLOCKED",
+        "owner": "CLAUDE",
+        "next_action": "Assemble the fictional handoff after scope and budget reviews.",
+        "done_when": "Demo handoff is ready for review.",
+        "blocked_reason": "Demo supplier scope and budget reviews are outstanding.",
+        "due_date": null,
+        "due_in": null,
+        "evidence_path": null
+      }
+    ],
+    "gary_required": [
+      {
+        "id": 1001,
+        "title": "Demo: review supplier scope",
+        "domain": "LEGAL",
+        "priority": 120,
+        "status": "NOT_STARTED",
+        "owner": "GARY",
+        "next_action": "Compare the fictional scope with the demo checklist.",
+        "done_when": "Demo scope review is recorded.",
+        "blocked_reason": null,
+        "due_date": null,
+        "due_in": null,
+        "evidence_path": null
+      },
+      {
+        "id": 1003,
+        "title": "Demo: review launch budget",
+        "domain": "FINANCE",
+        "priority": 220,
+        "status": "NOT_STARTED",
+        "owner": "GARY",
+        "next_action": "Review the fictional cost worksheet.",
+        "done_when": "Demo budget review is recorded.",
+        "blocked_reason": null,
+        "due_date": null,
+        "due_in": null,
+        "evidence_path": null
+      }
+    ],
+    "blocked": [
+      {
+        "id": 1004,
+        "title": "Demo: prepare project handoff",
+        "domain": "BUSINESS",
+        "priority": 220,
+        "status": "BLOCKED",
+        "owner": "CLAUDE",
+        "next_action": "Assemble the fictional handoff after scope and budget reviews.",
+        "done_when": "Demo handoff is ready for review.",
+        "blocked_reason": "Demo supplier scope and budget reviews are outstanding.",
+        "due_date": null,
+        "due_in": null,
+        "evidence_path": null
+      }
+    ],
+    "pending_approvals": [],
+    "queued_yellow": [],
+    "graph_blockers": [
+      {
+        "goal": "Demo supplier ready",
+        "goal_id": 2001,
+        "relation": "BLOCKED_BY",
+        "blocked_by": "Demo: review supplier scope",
+        "blocked_by_type": "TASK",
+        "blocked_by_id": 1001
+      },
+      {
+        "goal": "Demo launch ready",
+        "goal_id": 2002,
+        "relation": "BLOCKED_BY",
+        "blocked_by": "Demo: review launch budget",
+        "blocked_by_type": "TASK",
+        "blocked_by_id": 1003
+      }
+    ],
+    "open_obligations": [
+      {
+        "matter_key": "demo-supplier",
+        "matter_title": "Demo supplier onboarding",
+        "missing": 1,
+        "blocking": 1
+      },
+      {
+        "matter_key": "demo-launch",
+        "matter_title": "Demo launch readiness",
+        "missing": 1,
+        "blocking": 1
+      }
+    ],
+    "knowledge_warnings": [
+      {
+        "kind": "UNKNOWN",
+        "count": 2,
+        "text": "Two fictional signoffs are missing."
+      }
+    ],
+    "active_workflows": [],
+    "recent_changes": {
+      "new_facts": 4,
+      "superseded_facts": 0,
+      "new_conflicts": 0,
+      "new_entities": 2,
+      "new_events": 1,
+      "new_documents": 4,
+      "task_changes": 0,
+      "workflow_changes": 0
+    },
+    "recent_changes_quiet": false,
+    "counts": {
+      "claude_can_handle": 2,
+      "gary_required": 2,
+      "blocked": 1,
+      "approvals": 0,
+      "yellow": 0,
+      "deadlines": 0,
+      "matters": 2
+    }
+  },
+  "get_changes": {
+    "window_days": 7,
+    "since": "2030-04-01T09:00:00Z",
+    "quiet": false,
+    "new_facts": [
+      {
+        "id": 6001,
+        "predicate": "review_stage",
+        "value": "Draft review",
+        "value_type": "TEXT",
+        "unit": null,
+        "entity_id": 4001,
+        "entity_name": "Demo supplier project",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "state": "CURRENT",
+        "source": "Independent synthetic fixture",
+        "evidence_document_id": null,
+        "authority_note": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+        "asserted_at": "2030-04-08T09:00:00Z",
+        "last_verified_at": null,
+        "freshness_days": null,
+        "material": true,
+        "superseded_by": null,
+        "source_trust": "DEMO_ONLY"
+      },
+      {
+        "id": 6002,
+        "predicate": "scope_status",
+        "value": "Awaiting demo signoff",
+        "value_type": "TEXT",
+        "unit": null,
+        "entity_id": 4001,
+        "entity_name": "Demo supplier project",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "state": "CURRENT",
+        "source": "Independent synthetic fixture",
+        "evidence_document_id": null,
+        "authority_note": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+        "asserted_at": "2030-04-08T09:00:00Z",
+        "last_verified_at": null,
+        "freshness_days": null,
+        "material": true,
+        "superseded_by": null,
+        "source_trust": "DEMO_ONLY"
+      },
+      {
+        "id": 6003,
+        "predicate": "delivery_method",
+        "value": "Illustrative document handoff",
+        "value_type": "TEXT",
+        "unit": null,
+        "entity_id": 4002,
+        "entity_name": "Demo launch project",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "state": "CURRENT",
+        "source": "Independent synthetic fixture",
+        "evidence_document_id": null,
+        "authority_note": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+        "asserted_at": "2030-04-08T09:00:00Z",
+        "last_verified_at": null,
+        "freshness_days": null,
+        "material": true,
+        "superseded_by": null,
+        "source_trust": "DEMO_ONLY"
+      },
+      {
+        "id": 6004,
+        "predicate": "release_stage",
+        "value": "Demo planning",
+        "value_type": "TEXT",
+        "unit": null,
+        "entity_id": 4002,
+        "entity_name": "Demo launch project",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "state": "CURRENT",
+        "source": "Independent synthetic fixture",
+        "evidence_document_id": null,
+        "authority_note": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+        "asserted_at": "2030-04-08T09:00:00Z",
+        "last_verified_at": null,
+        "freshness_days": null,
+        "material": true,
+        "superseded_by": null,
+        "source_trust": "DEMO_ONLY"
+      }
+    ],
+    "superseded_facts": [],
+    "new_conflicts": [],
+    "new_entities": [
+      {
+        "id": 4001,
+        "key": "demo-entity-001",
+        "type": "PROJECT",
+        "name": "Demo supplier project",
+        "domain": "LEGAL",
+        "status": "ACTIVE",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "fact_count": 2,
+        "aliases": []
+      },
+      {
+        "id": 4002,
+        "key": "demo-entity-002",
+        "type": "PROJECT",
+        "name": "Demo launch project",
+        "domain": "BUSINESS",
+        "status": "ACTIVE",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "fact_count": 2,
+        "aliases": []
+      }
+    ],
+    "new_events": [
+      {
+        "id": 9001,
+        "type": "PROJECT_EVENT",
+        "title": "Demo workspace initialized",
+        "occurred_on": "2030-04-08",
+        "date_confidence": "ESTIMATE",
+        "domain": "BUSINESS",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "what_changed": "Four fictional documents and four example tasks were created.",
+        "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented."
+      }
+    ],
+    "new_documents": [
+      {
+        "id": 3001,
+        "domain": "LEGAL",
+        "document_type": "DEMO_DOCUMENT",
+        "title": "Demo supplier scope",
+        "date": "2030-04-07",
+        "source": "Independent synthetic fixture",
+        "local_path": "DEMO_ONLY_NO_FILE",
+        "sha256": "NO_FILE_DEMO",
+        "size_bytes": 0,
+        "verified": 0,
+        "related_entity": null,
+        "related_task_id": null,
+        "ingested_at": "2030-04-08T09:00:00Z",
+        "original_name": "demo-document-001.pdf",
+        "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented."
+      },
+      {
+        "id": 3002,
+        "domain": "LEGAL",
+        "document_type": "DEMO_DOCUMENT",
+        "title": "Demo review checklist",
+        "date": "2030-04-07",
+        "source": "Independent synthetic fixture",
+        "local_path": "DEMO_ONLY_NO_FILE",
+        "sha256": "NO_FILE_DEMO",
+        "size_bytes": 0,
+        "verified": 0,
+        "related_entity": null,
+        "related_task_id": null,
+        "ingested_at": "2030-04-08T09:00:00Z",
+        "original_name": "demo-document-002.pdf",
+        "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented."
+      },
+      {
+        "id": 3003,
+        "domain": "BUSINESS",
+        "document_type": "DEMO_DOCUMENT",
+        "title": "Demo launch plan",
+        "date": "2030-04-07",
+        "source": "Independent synthetic fixture",
+        "local_path": "DEMO_ONLY_NO_FILE",
+        "sha256": "NO_FILE_DEMO",
+        "size_bytes": 0,
+        "verified": 0,
+        "related_entity": null,
+        "related_task_id": null,
+        "ingested_at": "2030-04-08T09:00:00Z",
+        "original_name": "demo-document-003.pdf",
+        "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented."
+      },
+      {
+        "id": 3004,
+        "domain": "FINANCE",
+        "document_type": "DEMO_DOCUMENT",
+        "title": "Demo cost worksheet",
+        "date": "2030-04-07",
+        "source": "Independent synthetic fixture",
+        "local_path": "DEMO_ONLY_NO_FILE",
+        "sha256": "NO_FILE_DEMO",
+        "size_bytes": 0,
+        "verified": 0,
+        "related_entity": null,
+        "related_task_id": null,
+        "ingested_at": "2030-04-08T09:00:00Z",
+        "original_name": "demo-document-004.pdf",
+        "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented."
+      }
+    ],
+    "task_changes": [],
+    "deadline_changes": [],
+    "workflow_changes": [],
+    "approvals": [],
+    "attention_queue": []
+  },
+  "get_brain_overview": {
+    "counts": {
+      "entities": 2,
+      "relationships": 0,
+      "facts_current": 4,
+      "facts_superseded": 0,
+      "events": 1,
+      "goals": 2,
+      "constraints": 1,
+      "matters": 2,
+      "decisions": 1,
+      "dependencies": 4
+    },
+    "authority_distribution": {
+      "DEMO_FIXTURE": 4
+    },
+    "confidence_distribution": {
+      "ESTIMATE": 4
+    },
+    "authority_order": [
+      "DEMO_FIXTURE"
+    ],
+    "authority_definitions": {
+      "VERIFIED": "Demo presentation category only; no real evidence is asserted.",
+      "DOCUMENT_ASSERTED": "Demo presentation category only; no real evidence is asserted.",
+      "USER_CONFIRMED": "Demo presentation category only; no real evidence is asserted.",
+      "USER_REPORTED": "Demo presentation category only; no real evidence is asserted.",
+      "ESTIMATE": "Demo presentation category only; no real evidence is asserted.",
+      "UNKNOWN": "Demo presentation category only; no real evidence is asserted."
+    }
+  },
+  "get_brain_health": {
+    "counts": {
+      "entities": 2,
+      "relationships": 0,
+      "facts_current": 4,
+      "facts_superseded": 0,
+      "events": 1,
+      "goals": 2,
+      "constraints": 1,
+      "matters": 2,
+      "decisions": 1,
+      "dependencies": 4
+    },
+    "authority_distribution": {
+      "DEMO_FIXTURE": 4
+    },
+    "confidence_distribution": {
+      "ESTIMATE": 4
+    },
+    "coverage": [
+      {
+        "domain": "LEGAL",
+        "entities": 1,
+        "facts": 2,
+        "evidence_gaps": 1,
+        "conflicts": 0,
+        "unknown_material": 1
+      },
+      {
+        "domain": "BUSINESS",
+        "entities": 1,
+        "facts": 2,
+        "evidence_gaps": 1,
+        "conflicts": 0,
+        "unknown_material": 1
+      }
+    ],
+    "conflicts": [],
+    "stale": [],
+    "unknown_material": [
+      {
+        "predicate": "scope_signoff",
+        "domain": "LEGAL",
+        "why_it_matters": "Demonstrates an incomplete fictional supplier review."
+      },
+      {
+        "predicate": "budget_signoff",
+        "domain": "BUSINESS",
+        "why_it_matters": "Demonstrates an incomplete fictional launch review."
+      }
+    ],
+    "weak_material": [
+      {
+        "id": 6001,
+        "predicate": "review_stage",
+        "value": "Draft review",
+        "value_type": "TEXT",
+        "unit": null,
+        "entity_id": 4001,
+        "entity_name": "Demo supplier project",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "state": "CURRENT",
+        "source": "Independent synthetic fixture",
+        "evidence_document_id": null,
+        "authority_note": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+        "asserted_at": "2030-04-08T09:00:00Z",
+        "last_verified_at": null,
+        "freshness_days": null,
+        "material": true,
+        "superseded_by": null,
+        "source_trust": "DEMO_ONLY"
+      },
+      {
+        "id": 6002,
+        "predicate": "scope_status",
+        "value": "Awaiting demo signoff",
+        "value_type": "TEXT",
+        "unit": null,
+        "entity_id": 4001,
+        "entity_name": "Demo supplier project",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "state": "CURRENT",
+        "source": "Independent synthetic fixture",
+        "evidence_document_id": null,
+        "authority_note": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+        "asserted_at": "2030-04-08T09:00:00Z",
+        "last_verified_at": null,
+        "freshness_days": null,
+        "material": true,
+        "superseded_by": null,
+        "source_trust": "DEMO_ONLY"
+      },
+      {
+        "id": 6003,
+        "predicate": "delivery_method",
+        "value": "Illustrative document handoff",
+        "value_type": "TEXT",
+        "unit": null,
+        "entity_id": 4002,
+        "entity_name": "Demo launch project",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "state": "CURRENT",
+        "source": "Independent synthetic fixture",
+        "evidence_document_id": null,
+        "authority_note": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+        "asserted_at": "2030-04-08T09:00:00Z",
+        "last_verified_at": null,
+        "freshness_days": null,
+        "material": true,
+        "superseded_by": null,
+        "source_trust": "DEMO_ONLY"
+      },
+      {
+        "id": 6004,
+        "predicate": "release_stage",
+        "value": "Demo planning",
+        "value_type": "TEXT",
+        "unit": null,
+        "entity_id": 4002,
+        "entity_name": "Demo launch project",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "state": "CURRENT",
+        "source": "Independent synthetic fixture",
+        "evidence_document_id": null,
+        "authority_note": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+        "asserted_at": "2030-04-08T09:00:00Z",
+        "last_verified_at": null,
+        "freshness_days": null,
+        "material": true,
+        "superseded_by": null,
+        "source_trust": "DEMO_ONLY"
+      }
+    ],
+    "missing_evidence": [
+      {
+        "id": 8001,
+        "matter_id": 5001,
+        "goal_id": 2001,
+        "requirement": "Demo scope signoff",
+        "detail": "This fictional signoff is intentionally absent to demonstrate evidence gaps.",
+        "required": 1,
+        "status": "MISSING",
+        "held_document_id": null,
+        "source_form": null,
+        "requested_on": null,
+        "due_on": null,
+        "blocking": 1,
+        "created_at": "2030-04-08T09:00:00Z",
+        "updated_at": "2030-04-08T09:00:00Z",
+        "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+        "matter_title": "Demo supplier onboarding",
+        "matter_key": "demo-supplier"
+      },
+      {
+        "id": 8002,
+        "matter_id": 5002,
+        "goal_id": 2002,
+        "requirement": "Demo budget signoff",
+        "detail": "This fictional signoff is intentionally absent to demonstrate evidence gaps.",
+        "required": 1,
+        "status": "MISSING",
+        "held_document_id": null,
+        "source_form": null,
+        "requested_on": null,
+        "due_on": null,
+        "blocking": 1,
+        "created_at": "2030-04-08T09:00:00Z",
+        "updated_at": "2030-04-08T09:00:00Z",
+        "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+        "matter_title": "Demo launch readiness",
+        "matter_key": "demo-launch"
+      }
+    ],
+    "unverified_deadlines": [],
+    "no_jurisdiction": [],
+    "external_text_count": 0,
+    "headline": [
+      {
+        "kind": "UNKNOWN",
+        "count": 2,
+        "label": "Missing fictional signoffs"
+      },
+      {
+        "kind": "ESTIMATE",
+        "count": 4,
+        "label": "Synthetic example facts"
+      }
+    ]
+  },
+  "get_brain_facts": [
+    {
+      "id": 6001,
+      "predicate": "review_stage",
+      "value": "Draft review",
+      "value_type": "TEXT",
+      "unit": null,
+      "entity_id": 4001,
+      "entity_name": "Demo supplier project",
+      "authority": "DEMO_FIXTURE",
+      "confidence": "ESTIMATE",
+      "state": "CURRENT",
+      "source": "Independent synthetic fixture",
+      "evidence_document_id": null,
+      "authority_note": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+      "asserted_at": "2030-04-08T09:00:00Z",
+      "last_verified_at": null,
+      "freshness_days": null,
+      "material": true,
+      "superseded_by": null,
+      "source_trust": "DEMO_ONLY"
+    },
+    {
+      "id": 6002,
+      "predicate": "scope_status",
+      "value": "Awaiting demo signoff",
+      "value_type": "TEXT",
+      "unit": null,
+      "entity_id": 4001,
+      "entity_name": "Demo supplier project",
+      "authority": "DEMO_FIXTURE",
+      "confidence": "ESTIMATE",
+      "state": "CURRENT",
+      "source": "Independent synthetic fixture",
+      "evidence_document_id": null,
+      "authority_note": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+      "asserted_at": "2030-04-08T09:00:00Z",
+      "last_verified_at": null,
+      "freshness_days": null,
+      "material": true,
+      "superseded_by": null,
+      "source_trust": "DEMO_ONLY"
+    },
+    {
+      "id": 6003,
+      "predicate": "delivery_method",
+      "value": "Illustrative document handoff",
+      "value_type": "TEXT",
+      "unit": null,
+      "entity_id": 4002,
+      "entity_name": "Demo launch project",
+      "authority": "DEMO_FIXTURE",
+      "confidence": "ESTIMATE",
+      "state": "CURRENT",
+      "source": "Independent synthetic fixture",
+      "evidence_document_id": null,
+      "authority_note": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+      "asserted_at": "2030-04-08T09:00:00Z",
+      "last_verified_at": null,
+      "freshness_days": null,
+      "material": true,
+      "superseded_by": null,
+      "source_trust": "DEMO_ONLY"
+    },
+    {
+      "id": 6004,
+      "predicate": "release_stage",
+      "value": "Demo planning",
+      "value_type": "TEXT",
+      "unit": null,
+      "entity_id": 4002,
+      "entity_name": "Demo launch project",
+      "authority": "DEMO_FIXTURE",
+      "confidence": "ESTIMATE",
+      "state": "CURRENT",
+      "source": "Independent synthetic fixture",
+      "evidence_document_id": null,
+      "authority_note": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+      "asserted_at": "2030-04-08T09:00:00Z",
+      "last_verified_at": null,
+      "freshness_days": null,
+      "material": true,
+      "superseded_by": null,
+      "source_trust": "DEMO_ONLY"
+    }
+  ],
+  "get_brain_entities": [
+    {
+      "id": 4001,
+      "key": "demo-entity-001",
+      "type": "PROJECT",
+      "name": "Demo supplier project",
+      "domain": "LEGAL",
+      "status": "ACTIVE",
+      "authority": "DEMO_FIXTURE",
+      "confidence": "ESTIMATE",
+      "fact_count": 2,
+      "aliases": []
+    },
+    {
+      "id": 4002,
+      "key": "demo-entity-002",
+      "type": "PROJECT",
+      "name": "Demo launch project",
+      "domain": "BUSINESS",
+      "status": "ACTIVE",
+      "authority": "DEMO_FIXTURE",
+      "confidence": "ESTIMATE",
+      "fact_count": 2,
+      "aliases": []
+    }
+  ],
+  "get_brain_goals": [
+    {
+      "id": 2001,
+      "key": "demo-goal-001",
+      "title": "Demo supplier ready",
+      "domain": "LEGAL",
+      "mission_step": 1,
+      "status": "BLOCKED",
+      "success_condition": "Fictional scope review completed.",
+      "authority": "DEMO_FIXTURE",
+      "confidence": "ESTIMATE",
+      "blocked_by": [
+        "Demo: review supplier scope"
+      ],
+      "blocked": true
+    },
+    {
+      "id": 2002,
+      "key": "demo-goal-002",
+      "title": "Demo launch ready",
+      "domain": "BUSINESS",
+      "mission_step": 2,
+      "status": "BLOCKED",
+      "success_condition": "Fictional budget review completed.",
+      "authority": "DEMO_FIXTURE",
+      "confidence": "ESTIMATE",
+      "blocked_by": [
+        "Demo: review launch budget"
+      ],
+      "blocked": true
+    }
+  ],
+  "get_brain_events": [
+    {
+      "id": 9001,
+      "type": "PROJECT_EVENT",
+      "title": "Demo workspace initialized",
+      "occurred_on": "2030-04-08",
+      "date_confidence": "ESTIMATE",
+      "domain": "BUSINESS",
+      "authority": "DEMO_FIXTURE",
+      "confidence": "ESTIMATE",
+      "what_changed": "Four fictional documents and four example tasks were created.",
+      "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented."
+    }
+  ],
+  "get_brain_decisions": [
+    {
+      "id": 9101,
+      "decision_key": "demo-decision-001",
+      "title": "Use synthetic data for portfolio review",
+      "domain": "BUSINESS",
+      "state": "ACTIVE",
+      "rationale": "Show application behavior without exposing operational data.",
+      "decided_on": "2030-04-08",
+      "decided_by": "DEMO_FIXTURE",
+      "supersedes": null,
+      "superseded_by": null,
+      "asserted_by": "DEMO_FIXTURE",
+      "asserted_at": "2030-04-08T09:00:00Z",
+      "evidence_document_id": null,
+      "confidence": "ESTIMATE",
+      "created_at": "2030-04-08T09:00:00Z",
+      "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented."
+    }
+  ],
+  "get_brain_dependencies": [
+    {
+      "id": 7001,
+      "from_type": "GOAL",
+      "from_id": 2001,
+      "relation": "BLOCKED_BY",
+      "to_type": "TASK",
+      "to_id": 1001,
+      "satisfied": 0,
+      "rationale": "Illustrative dependency in the fictional demo.",
+      "asserted_by": "DEMO_FIXTURE",
+      "asserted_at": "2030-04-08T09:00:00Z",
+      "created_at": "2030-04-08T09:00:00Z"
+    },
+    {
+      "id": 7002,
+      "from_type": "GOAL",
+      "from_id": 2002,
+      "relation": "BLOCKED_BY",
+      "to_type": "TASK",
+      "to_id": 1003,
+      "satisfied": 0,
+      "rationale": "Illustrative dependency in the fictional demo.",
+      "asserted_by": "DEMO_FIXTURE",
+      "asserted_at": "2030-04-08T09:00:00Z",
+      "created_at": "2030-04-08T09:00:00Z"
+    },
+    {
+      "id": 7003,
+      "from_type": "TASK",
+      "from_id": 1004,
+      "relation": "BLOCKED_BY",
+      "to_type": "TASK",
+      "to_id": 1001,
+      "satisfied": 0,
+      "rationale": "The fictional handoff requires the demo scope and budget reviews.",
+      "asserted_by": "DEMO_FIXTURE",
+      "asserted_at": "2030-04-08T09:00:00Z",
+      "created_at": "2030-04-08T09:00:00Z"
+    },
+    {
+      "id": 7004,
+      "from_type": "TASK",
+      "from_id": 1004,
+      "relation": "BLOCKED_BY",
+      "to_type": "TASK",
+      "to_id": 1003,
+      "satisfied": 0,
+      "rationale": "The fictional handoff requires the demo scope and budget reviews.",
+      "asserted_by": "DEMO_FIXTURE",
+      "asserted_at": "2030-04-08T09:00:00Z",
+      "created_at": "2030-04-08T09:00:00Z"
+    }
+  ],
+  "get_brain_constraints": [
+    {
+      "id": 9201,
+      "constraint_key": "demo-constraint-001",
+      "title": "Demo actions remain simulated",
+      "constraint_type": "SCOPE",
+      "domain": "BUSINESS",
+      "detail": "No backend, document storage, approvals or outbound actions are connected.",
+      "severity": "HIGH",
+      "active": 1,
+      "asserted_by": "DEMO_FIXTURE",
+      "asserted_at": "2030-04-08T09:00:00Z",
+      "evidence_document_id": null,
+      "confidence": "ESTIMATE",
+      "created_at": "2030-04-08T09:00:00Z",
+      "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented."
+    }
+  ],
+  "get_legal": {
+    "domain": "LEGAL",
+    "matters": [
+      {
+        "id": 5001,
+        "key": "demo-supplier",
+        "title": "Demo supplier onboarding",
+        "type": "BUSINESS_REVIEW",
+        "domain": "LEGAL",
+        "case_number": "DEMO-REVIEW-001",
+        "case_number_confidence": "ESTIMATE",
+        "jurisdiction": "DEMO_ONLY",
+        "status": "ACTIVE",
+        "never_merge": true,
+        "court": "NOT_APPLICABLE_DEMO",
+        "jurisdiction_tz": "UTC",
+        "opened_on": "2030-04-01",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+        "next_deadline": null,
+        "deadlines": [],
+        "current_order": "NOT_APPLICABLE_DEMO",
+        "evidence": {
+          "total": 1,
+          "held": 0,
+          "missing": 1,
+          "blocking": 1,
+          "items": [
+            {
+              "id": 8001,
+              "matter_id": 5001,
+              "goal_id": 2001,
+              "requirement": "Demo scope signoff",
+              "detail": "This fictional signoff is intentionally absent to demonstrate evidence gaps.",
+              "required": 1,
+              "status": "MISSING",
+              "held_document_id": null,
+              "source_form": null,
+              "requested_on": null,
+              "due_on": null,
+              "blocking": 1,
+              "created_at": "2030-04-08T09:00:00Z",
+              "updated_at": "2030-04-08T09:00:00Z",
+              "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+              "matter_title": "Demo supplier onboarding",
+              "matter_key": "demo-supplier"
+            }
+          ]
+        },
+        "documents": [
+          {
+            "doc_uid": "demo-document-001",
+            "title": "Demo supplier scope",
+            "type": "DEMO_DOCUMENT",
+            "status": "FILED"
+          },
+          {
+            "doc_uid": "demo-document-002",
+            "title": "Demo review checklist",
+            "type": "DEMO_DOCUMENT",
+            "status": "NEEDS_REVIEW"
+          }
+        ],
+        "tasks": [
+          {
+            "id": 1001,
+            "title": "Demo: review supplier scope",
+            "domain": "LEGAL",
+            "priority": 120,
+            "status": "NOT_STARTED",
+            "owner": "GARY",
+            "next_action": "Compare the fictional scope with the demo checklist.",
+            "done_when": "Demo scope review is recorded.",
+            "blocked_reason": null,
+            "due_date": null,
+            "due_in": null,
+            "evidence_path": null
+          },
+          {
+            "id": 1002,
+            "title": "Demo: draft supplier checklist",
+            "domain": "LEGAL",
+            "priority": 120,
+            "status": "NOT_STARTED",
+            "owner": "CLAUDE",
+            "next_action": "Prepare an illustrative checklist from synthetic records.",
+            "done_when": "Draft checklist is available in the demo.",
+            "blocked_reason": null,
+            "due_date": null,
+            "due_in": null,
+            "evidence_path": null
+          }
+        ],
+        "blocked_by": [
+          "Demo scope signoff"
+        ]
+      },
+      {
+        "id": 5002,
+        "key": "demo-launch",
+        "title": "Demo launch readiness",
+        "type": "BUSINESS_REVIEW",
+        "domain": "LEGAL",
+        "case_number": "DEMO-REVIEW-002",
+        "case_number_confidence": "ESTIMATE",
+        "jurisdiction": "DEMO_ONLY",
+        "status": "ACTIVE",
+        "never_merge": true,
+        "court": "NOT_APPLICABLE_DEMO",
+        "jurisdiction_tz": "UTC",
+        "opened_on": "2030-04-01",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+        "next_deadline": null,
+        "deadlines": [],
+        "current_order": "NOT_APPLICABLE_DEMO",
+        "evidence": {
+          "total": 1,
+          "held": 0,
+          "missing": 1,
+          "blocking": 1,
+          "items": [
+            {
+              "id": 8002,
+              "matter_id": 5002,
+              "goal_id": 2002,
+              "requirement": "Demo budget signoff",
+              "detail": "This fictional signoff is intentionally absent to demonstrate evidence gaps.",
+              "required": 1,
+              "status": "MISSING",
+              "held_document_id": null,
+              "source_form": null,
+              "requested_on": null,
+              "due_on": null,
+              "blocking": 1,
+              "created_at": "2030-04-08T09:00:00Z",
+              "updated_at": "2030-04-08T09:00:00Z",
+              "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented.",
+              "matter_title": "Demo launch readiness",
+              "matter_key": "demo-launch"
+            }
+          ]
+        },
+        "documents": [
+          {
+            "doc_uid": "demo-document-003",
+            "title": "Demo launch plan",
+            "type": "DEMO_DOCUMENT",
+            "status": "FILED"
+          },
+          {
+            "doc_uid": "demo-document-004",
+            "title": "Demo cost worksheet",
+            "type": "DEMO_DOCUMENT",
+            "status": "FILED"
+          }
+        ],
+        "tasks": [
+          {
+            "id": 1003,
+            "title": "Demo: review launch budget",
+            "domain": "FINANCE",
+            "priority": 220,
+            "status": "NOT_STARTED",
+            "owner": "GARY",
+            "next_action": "Review the fictional cost worksheet.",
+            "done_when": "Demo budget review is recorded.",
+            "blocked_reason": null,
+            "due_date": null,
+            "due_in": null,
+            "evidence_path": null
+          },
+          {
+            "id": 1004,
+            "title": "Demo: prepare project handoff",
+            "domain": "BUSINESS",
+            "priority": 220,
+            "status": "BLOCKED",
+            "owner": "CLAUDE",
+            "next_action": "Assemble the fictional handoff after scope and budget reviews.",
+            "done_when": "Demo handoff is ready for review.",
+            "blocked_reason": "Demo supplier scope and budget reviews are outstanding.",
+            "due_date": null,
+            "due_in": null,
+            "evidence_path": null
+          }
+        ],
+        "blocked_by": [
+          "Demo budget signoff"
+        ]
+      }
+    ],
+    "count": 2,
+    "never_merge_note": "Keep the two fictional project reviews distinct.",
+    "totals": {
+      "evidence_missing": 2,
+      "evidence_blocking": 2,
+      "evidence_held": 0,
+      "deadlines": 0,
+      "open_tasks": 4
+    }
+  },
+  "get_domain": {
+    "domain": "BUSINESS",
+    "configured": true,
+    "matters": [],
+    "tasks": [
+      {
+        "id": 1004,
+        "title": "Demo: prepare project handoff",
+        "domain": "BUSINESS",
+        "priority": 220,
+        "status": "BLOCKED",
+        "owner": "CLAUDE",
+        "next_action": "Assemble the fictional handoff after scope and budget reviews.",
+        "done_when": "Demo handoff is ready for review.",
+        "blocked_reason": "Demo supplier scope and budget reviews are outstanding.",
+        "due_date": null,
+        "due_in": null,
+        "evidence_path": null
+      }
+    ],
+    "documents": [
+      {
+        "doc_uid": "demo-document-003",
+        "id": 3003,
+        "title": "Demo launch plan",
+        "domain": "BUSINESS",
+        "document_type": "DEMO_DOCUMENT",
+        "issuing_source": "Fictional demo workspace",
+        "document_date": "2030-04-07",
+        "date_confidence": "ESTIMATE",
+        "case_reference": "DEMO-REVIEW-002",
+        "page_count": 1,
+        "classification": "BUSINESS",
+        "classify_method": "DEMO_FIXTURE",
+        "status": "FILED",
+        "authority": "DEMO_FIXTURE",
+        "source_trust": "DEMO_ONLY",
+        "matter": "Demo launch readiness",
+        "aliases": [
+          "demo-file-003"
+        ],
+        "tags": [
+          "fictional",
+          "demo"
+        ],
+        "captured_at": "2030-04-08T09:00:00Z",
+        "pages": [
+          {
+            "page_no": 1,
+            "original_name": "demo-document-003.pdf",
+            "type": "pdf",
+            "quality": "DEMO_ONLY",
+            "size_bytes": 0,
+            "sha256_short": "NO_FILE_DEMO",
+            "exists": false
+          }
+        ]
+      }
+    ],
+    "facts_count": 2,
+    "metrics": [],
+    "events": [
+      {
+        "id": 9001,
+        "type": "PROJECT_EVENT",
+        "title": "Demo workspace initialized",
+        "occurred_on": "2030-04-08",
+        "date_confidence": "ESTIMATE",
+        "domain": "BUSINESS",
+        "authority": "DEMO_FIXTURE",
+        "confidence": "ESTIMATE",
+        "what_changed": "Four fictional documents and four example tasks were created.",
+        "notes": "Fictional Operations Command Center demo; no real person, client, document or system is represented."
+      }
+    ],
+    "evidence_missing": 1
+  },
+  "list_tasks": {
+    "view": "OPEN",
+    "domain": null,
+    "tasks": [
+      {
+        "id": 1001,
+        "title": "Demo: review supplier scope",
+        "domain": "LEGAL",
+        "priority": 120,
+        "status": "NOT_STARTED",
+        "owner": "GARY",
+        "next_action": "Compare the fictional scope with the demo checklist.",
+        "done_when": "Demo scope review is recorded.",
+        "blocked_reason": null,
+        "due_date": null,
+        "due_in": null,
+        "evidence_path": null,
+        "domain_label": "Legal",
+        "mission_tier": 1,
+        "domain_rank": 120,
+        "dependency_blockers": []
+      },
+      {
+        "id": 1002,
+        "title": "Demo: draft supplier checklist",
+        "domain": "LEGAL",
+        "priority": 120,
+        "status": "NOT_STARTED",
+        "owner": "CLAUDE",
+        "next_action": "Prepare an illustrative checklist from synthetic records.",
+        "done_when": "Draft checklist is available in the demo.",
+        "blocked_reason": null,
+        "due_date": null,
+        "due_in": null,
+        "evidence_path": null,
+        "domain_label": "Legal",
+        "mission_tier": 1,
+        "domain_rank": 120,
+        "dependency_blockers": []
+      },
+      {
+        "id": 1003,
+        "title": "Demo: review launch budget",
+        "domain": "FINANCE",
+        "priority": 220,
+        "status": "NOT_STARTED",
+        "owner": "GARY",
+        "next_action": "Review the fictional cost worksheet.",
+        "done_when": "Demo budget review is recorded.",
+        "blocked_reason": null,
+        "due_date": null,
+        "due_in": null,
+        "evidence_path": null,
+        "domain_label": "Finance",
+        "mission_tier": 2,
+        "domain_rank": 220,
+        "dependency_blockers": []
+      },
+      {
+        "id": 1004,
+        "title": "Demo: prepare project handoff",
+        "domain": "BUSINESS",
+        "priority": 220,
+        "status": "BLOCKED",
+        "owner": "CLAUDE",
+        "next_action": "Assemble the fictional handoff after scope and budget reviews.",
+        "done_when": "Demo handoff is ready for review.",
+        "blocked_reason": "Demo supplier scope and budget reviews are outstanding.",
+        "due_date": null,
+        "due_in": null,
+        "evidence_path": null,
+        "domain_label": "Business",
+        "mission_tier": 2,
+        "domain_rank": 220,
+        "dependency_blockers": [
+          1001,
+          1003
+        ]
+      }
+    ],
+    "count": 4,
+    "counts": {
+      "OPEN": 4,
+      "GARY": 2,
+      "CLAUDE": 2,
+      "BLOCKED": 1,
+      "COMPLETED": 0,
+      "VERIFIED": 0,
+      "ALL": 4
+    },
+    "filters": [
+      "OPEN",
+      "GARY",
+      "CLAUDE",
+      "BLOCKED",
+      "COMPLETED",
+      "VERIFIED",
+      "ALL"
+    ]
+  },
+  "find_documents": {
+    "query": "",
+    "explanation": "Independent fictional document metadata; no source files are included.",
+    "confident": false,
+    "best_doc_uid": null,
+    "results": [
+      {
+        "doc_uid": "demo-document-001",
+        "id": 3001,
+        "title": "Demo supplier scope",
+        "domain": "LEGAL",
+        "document_type": "DEMO_DOCUMENT",
+        "issuing_source": "Fictional demo workspace",
+        "document_date": "2030-04-07",
+        "date_confidence": "ESTIMATE",
+        "case_reference": "DEMO-REVIEW-001",
+        "page_count": 1,
+        "classification": "LEGAL",
+        "classify_method": "DEMO_FIXTURE",
+        "status": "FILED",
+        "authority": "DEMO_FIXTURE",
+        "source_trust": "DEMO_ONLY",
+        "matter": "Demo supplier onboarding",
+        "aliases": [
+          "demo-file-001"
+        ],
+        "tags": [
+          "fictional",
+          "demo"
+        ],
+        "captured_at": "2030-04-08T09:00:00Z",
+        "pages": [
+          {
+            "page_no": 1,
+            "original_name": "demo-document-001.pdf",
+            "type": "pdf",
+            "quality": "DEMO_ONLY",
+            "size_bytes": 0,
+            "sha256_short": "NO_FILE_DEMO",
+            "exists": false
+          }
+        ],
+        "score": 0.0,
+        "matched_on": [
+          "demo"
+        ],
+        "exists_on_disk": false,
+        "is_best": false
+      },
+      {
+        "doc_uid": "demo-document-002",
+        "id": 3002,
+        "title": "Demo review checklist",
+        "domain": "LEGAL",
+        "document_type": "DEMO_DOCUMENT",
+        "issuing_source": "Fictional demo workspace",
+        "document_date": "2030-04-07",
+        "date_confidence": "ESTIMATE",
+        "case_reference": "DEMO-REVIEW-001",
+        "page_count": 1,
+        "classification": "LEGAL",
+        "classify_method": "DEMO_FIXTURE",
+        "status": "NEEDS_REVIEW",
+        "authority": "DEMO_FIXTURE",
+        "source_trust": "DEMO_ONLY",
+        "matter": "Demo supplier onboarding",
+        "aliases": [
+          "demo-file-002"
+        ],
+        "tags": [
+          "fictional",
+          "demo"
+        ],
+        "captured_at": "2030-04-08T09:00:00Z",
+        "pages": [
+          {
+            "page_no": 1,
+            "original_name": "demo-document-002.pdf",
+            "type": "pdf",
+            "quality": "DEMO_ONLY",
+            "size_bytes": 0,
+            "sha256_short": "NO_FILE_DEMO",
+            "exists": false
+          }
+        ],
+        "score": 0.0,
+        "matched_on": [
+          "demo"
+        ],
+        "exists_on_disk": false,
+        "is_best": false
+      },
+      {
+        "doc_uid": "demo-document-003",
+        "id": 3003,
+        "title": "Demo launch plan",
+        "domain": "BUSINESS",
+        "document_type": "DEMO_DOCUMENT",
+        "issuing_source": "Fictional demo workspace",
+        "document_date": "2030-04-07",
+        "date_confidence": "ESTIMATE",
+        "case_reference": "DEMO-REVIEW-002",
+        "page_count": 1,
+        "classification": "BUSINESS",
+        "classify_method": "DEMO_FIXTURE",
+        "status": "FILED",
+        "authority": "DEMO_FIXTURE",
+        "source_trust": "DEMO_ONLY",
+        "matter": "Demo launch readiness",
+        "aliases": [
+          "demo-file-003"
+        ],
+        "tags": [
+          "fictional",
+          "demo"
+        ],
+        "captured_at": "2030-04-08T09:00:00Z",
+        "pages": [
+          {
+            "page_no": 1,
+            "original_name": "demo-document-003.pdf",
+            "type": "pdf",
+            "quality": "DEMO_ONLY",
+            "size_bytes": 0,
+            "sha256_short": "NO_FILE_DEMO",
+            "exists": false
+          }
+        ],
+        "score": 0.0,
+        "matched_on": [
+          "demo"
+        ],
+        "exists_on_disk": false,
+        "is_best": false
+      },
+      {
+        "doc_uid": "demo-document-004",
+        "id": 3004,
+        "title": "Demo cost worksheet",
+        "domain": "FINANCE",
+        "document_type": "DEMO_DOCUMENT",
+        "issuing_source": "Fictional demo workspace",
+        "document_date": "2030-04-07",
+        "date_confidence": "ESTIMATE",
+        "case_reference": "DEMO-REVIEW-002",
+        "page_count": 1,
+        "classification": "FINANCE",
+        "classify_method": "DEMO_FIXTURE",
+        "status": "FILED",
+        "authority": "DEMO_FIXTURE",
+        "source_trust": "DEMO_ONLY",
+        "matter": "Demo launch readiness",
+        "aliases": [
+          "demo-file-004"
+        ],
+        "tags": [
+          "fictional",
+          "demo"
+        ],
+        "captured_at": "2030-04-08T09:00:00Z",
+        "pages": [
+          {
+            "page_no": 1,
+            "original_name": "demo-document-004.pdf",
+            "type": "pdf",
+            "quality": "DEMO_ONLY",
+            "size_bytes": 0,
+            "sha256_short": "NO_FILE_DEMO",
+            "exists": false
+          }
+        ],
+        "score": 0.0,
+        "matched_on": [
+          "demo"
+        ],
+        "exists_on_disk": false,
+        "is_best": false
+      }
+    ],
+    "count": 4
+  },
+  "recent_documents": [
+    {
+      "doc_uid": "demo-document-004",
+      "id": 3004,
+      "title": "Demo cost worksheet",
+      "domain": "FINANCE",
+      "document_type": "DEMO_DOCUMENT",
+      "issuing_source": "Fictional demo workspace",
+      "document_date": "2030-04-07",
+      "date_confidence": "ESTIMATE",
+      "case_reference": "DEMO-REVIEW-002",
+      "page_count": 1,
+      "classification": "FINANCE",
+      "classify_method": "DEMO_FIXTURE",
+      "status": "FILED",
+      "authority": "DEMO_FIXTURE",
+      "source_trust": "DEMO_ONLY",
+      "matter": "Demo launch readiness",
+      "aliases": [
+        "demo-file-004"
+      ],
+      "tags": [
+        "fictional",
+        "demo"
+      ],
+      "captured_at": "2030-04-08T09:00:00Z",
+      "pages": [
+        {
+          "page_no": 1,
+          "original_name": "demo-document-004.pdf",
+          "type": "pdf",
+          "quality": "DEMO_ONLY",
+          "size_bytes": 0,
+          "sha256_short": "NO_FILE_DEMO",
+          "exists": false
+        }
+      ]
+    },
+    {
+      "doc_uid": "demo-document-003",
+      "id": 3003,
+      "title": "Demo launch plan",
+      "domain": "BUSINESS",
+      "document_type": "DEMO_DOCUMENT",
+      "issuing_source": "Fictional demo workspace",
+      "document_date": "2030-04-07",
+      "date_confidence": "ESTIMATE",
+      "case_reference": "DEMO-REVIEW-002",
+      "page_count": 1,
+      "classification": "BUSINESS",
+      "classify_method": "DEMO_FIXTURE",
+      "status": "FILED",
+      "authority": "DEMO_FIXTURE",
+      "source_trust": "DEMO_ONLY",
+      "matter": "Demo launch readiness",
+      "aliases": [
+        "demo-file-003"
+      ],
+      "tags": [
+        "fictional",
+        "demo"
+      ],
+      "captured_at": "2030-04-08T09:00:00Z",
+      "pages": [
+        {
+          "page_no": 1,
+          "original_name": "demo-document-003.pdf",
+          "type": "pdf",
+          "quality": "DEMO_ONLY",
+          "size_bytes": 0,
+          "sha256_short": "NO_FILE_DEMO",
+          "exists": false
+        }
+      ]
+    },
+    {
+      "doc_uid": "demo-document-002",
+      "id": 3002,
+      "title": "Demo review checklist",
+      "domain": "LEGAL",
+      "document_type": "DEMO_DOCUMENT",
+      "issuing_source": "Fictional demo workspace",
+      "document_date": "2030-04-07",
+      "date_confidence": "ESTIMATE",
+      "case_reference": "DEMO-REVIEW-001",
+      "page_count": 1,
+      "classification": "LEGAL",
+      "classify_method": "DEMO_FIXTURE",
+      "status": "NEEDS_REVIEW",
+      "authority": "DEMO_FIXTURE",
+      "source_trust": "DEMO_ONLY",
+      "matter": "Demo supplier onboarding",
+      "aliases": [
+        "demo-file-002"
+      ],
+      "tags": [
+        "fictional",
+        "demo"
+      ],
+      "captured_at": "2030-04-08T09:00:00Z",
+      "pages": [
+        {
+          "page_no": 1,
+          "original_name": "demo-document-002.pdf",
+          "type": "pdf",
+          "quality": "DEMO_ONLY",
+          "size_bytes": 0,
+          "sha256_short": "NO_FILE_DEMO",
+          "exists": false
+        }
+      ]
+    },
+    {
+      "doc_uid": "demo-document-001",
+      "id": 3001,
+      "title": "Demo supplier scope",
+      "domain": "LEGAL",
+      "document_type": "DEMO_DOCUMENT",
+      "issuing_source": "Fictional demo workspace",
+      "document_date": "2030-04-07",
+      "date_confidence": "ESTIMATE",
+      "case_reference": "DEMO-REVIEW-001",
+      "page_count": 1,
+      "classification": "LEGAL",
+      "classify_method": "DEMO_FIXTURE",
+      "status": "FILED",
+      "authority": "DEMO_FIXTURE",
+      "source_trust": "DEMO_ONLY",
+      "matter": "Demo supplier onboarding",
+      "aliases": [
+        "demo-file-001"
+      ],
+      "tags": [
+        "fictional",
+        "demo"
+      ],
+      "captured_at": "2030-04-08T09:00:00Z",
+      "pages": [
+        {
+          "page_no": 1,
+          "original_name": "demo-document-001.pdf",
+          "type": "pdf",
+          "quality": "DEMO_ONLY",
+          "size_bytes": 0,
+          "sha256_short": "NO_FILE_DEMO",
+          "exists": false
+        }
+      ]
+    }
+  ],
+  "document_review_queue": [
+    {
+      "doc_uid": "demo-document-002",
+      "id": 3002,
+      "title": "Demo review checklist",
+      "domain": "LEGAL",
+      "document_type": "DEMO_DOCUMENT",
+      "issuing_source": "Fictional demo workspace",
+      "document_date": "2030-04-07",
+      "date_confidence": "ESTIMATE",
+      "case_reference": "DEMO-REVIEW-001",
+      "page_count": 1,
+      "classification": "LEGAL",
+      "classify_method": "DEMO_FIXTURE",
+      "status": "NEEDS_REVIEW",
+      "authority": "DEMO_FIXTURE",
+      "source_trust": "DEMO_ONLY",
+      "matter": "Demo supplier onboarding",
+      "aliases": [
+        "demo-file-002"
+      ],
+      "tags": [
+        "fictional",
+        "demo"
+      ],
+      "captured_at": "2030-04-08T09:00:00Z",
+      "pages": [
+        {
+          "page_no": 1,
+          "original_name": "demo-document-002.pdf",
+          "type": "pdf",
+          "quality": "DEMO_ONLY",
+          "size_bytes": 0,
+          "sha256_short": "NO_FILE_DEMO",
+          "exists": false
+        }
+      ],
+      "reason": "Fictional checklist awaits demo classification review.",
+      "suggested_domain": "LEGAL",
+      "suggested_type": "DEMO_DOCUMENT"
+    }
+  ],
+  "document_stats": {
+    "total": 4,
+    "filed": 3,
+    "needs_review": 1,
+    "captures": 4,
+    "aliases": 4,
+    "by_domain": {
+      "LEGAL": 2,
+      "BUSINESS": 1,
+      "FINANCE": 1
+    }
+  },
+  "get_approvals": {
+    "yellow": [],
+    "yellow_count": 0,
+    "red_pending": [],
+    "red_count": 0,
+    "red_note": "No real approvals are available in this demo.",
+    "note": "Fictional Operations Command Center demo; no real person, client, document or system is represented."
+  },
+  "get_system_info": {
+    "gary_os_version": "demo",
+    "python_version": "not connected",
+    "claude_code_version": "not connected",
+    "life_mode": {
+      "ready": false,
+      "reason": "Read-only fictional demo; no live backend."
+    },
+    "data_root": "DEMO_ONLY_NO_STORAGE",
+    "source_root": "PUBLIC_SOURCE_DEMO",
+    "database": {
+      "path": "NOT_CONNECTED",
+      "schema_version": 0,
+      "code_schema_version": 0,
+      "pending_migrations": [],
+      "integrity": "NOT_CHECKED",
+      "foreign_keys": "NOT_CHECKED",
+      "tables": 0,
+      "size_bytes": 0
+    },
+    "audit": {
+      "valid": false,
+      "current_files": 0,
+      "legacy_files": 0,
+      "total_records": 0,
+      "chain_index_present": false
+    },
+    "clock": {
+      "verdict": "DEMO",
+      "drift_seconds": 0.0,
+      "source": "Fixed fictional timestamp; drift is not measured.",
+      "checked_at": "2030-04-08T09:00:00Z"
+    },
+    "timezone": {
+      "backend": "Fixed demo UTC",
+      "tzdata_version": "not connected",
+      "jurisdictions": {
+        "DEMO": "UTC"
+      }
+    },
+    "enforcement": {
+      "installed": false,
+      "managed_settings_present": false,
+      "writable_without_elevation": false,
+      "drift": [],
+      "stale": [],
+      "deploy_root": "NOT_CONNECTED"
+    },
+    "counts": {
+      "tasks": 4,
+      "documents": 4,
+      "logical_documents": 4,
+      "facts": 4,
+      "entities": 2,
+      "matters": 2,
+      "goals": 2,
+      "audit_log": 0
+    }
+  },
+  "get_system_health": {
+    "checks": [
+      {
+        "name": "demo_data",
+        "level": "OK",
+        "detail": "All visible records come from an independent fictional fixture.",
+        "fix": null
+      },
+      {
+        "name": "backend",
+        "level": "WARN",
+        "detail": "No backend or production system is connected.",
+        "fix": null
+      }
+    ],
+    "failures": 0,
+    "warnings": 1,
+    "ok": false,
+    "summary": "Demonstration only; no runtime health check was performed."
+  }
+}
